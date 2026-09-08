@@ -37,7 +37,6 @@ import {
   Download,
   Send,
 } from "lucide-react";
-import { FaXTwitter } from "react-icons/fa6";
 // import FoodSecurity from "../assets/tracks/Food Security.webp";
 
 
@@ -160,12 +159,7 @@ export const socialLinks = [
     name: "Facebook",
     url: "https://www.facebook.com/profile.php?id=61576697796195",
     icon: <Facebook size={18} />,
-  },
-  {
-    id: "twitter",
-    name: "X",
-    url: "https://x.com/Helixconfe69272",
-    icon: <FaXTwitter size={18} />,
+  }, />,
   },
   {
     id: "instagram",
