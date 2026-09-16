@@ -176,7 +176,7 @@ export const socialLinks = [
   {
     id: "linkedin",
     name: "LinkedIn",
-    url: "https://www.linkedin.com/company/helixconferences",
+    url: "https://www.linkedin.com/company/helixconferences.com/",
     icon: <Linkedin size={18} />,
   },
   {
