@@ -3,7 +3,6 @@ import HomeTemplate from "../components/HomeTemplate";
 import FlipClock from "../components/ui/FlipClock";
 
 const Home = () => {
-  const targetDate = "2026-01-01T00:00:00";
   return (
     <>
     
