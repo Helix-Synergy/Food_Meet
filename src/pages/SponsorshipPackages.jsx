@@ -1,5 +1,4 @@
-import { div } from "framer-motion/client";
-import { Check, Sparkle, Sparkles, Star } from "lucide-react";
+import { Sparkles } from "lucide-react";
 import React from "react";
 import { Link } from "react-router-dom";
 import { silver, gold, platinum, exhibitor } from "../assets";

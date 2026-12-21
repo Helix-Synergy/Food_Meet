@@ -1,10 +1,9 @@
 
 import React from 'react';
 import { tracks } from '../assets';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 const TracksSection = () => {
-  const navigate = useNavigate();
 
   return (
     <div className="py-6 px-4 md:py-12 md:px-6 bg-one/20 h-auto">

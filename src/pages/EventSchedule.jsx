@@ -1,4 +1,3 @@
-import { div } from "framer-motion/client";
 import React from "react";
 import EventSchedule from "../components/EventSchedule";
 // import EventSchedulePDF from "../components/EventSchedulePdf";
