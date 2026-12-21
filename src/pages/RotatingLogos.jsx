@@ -1,14 +1,8 @@
-import React, { useEffect, useRef, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import React from "react";
 import { trackImages } from "../assets";
 import { Sparkle } from "lucide-react";
 import { Link } from "react-router-dom";
 
-const VISIBLE_ICONS = 5;
-const CONTAINER_HEIGHT = 500;
-const ICON_HEIGHT = CONTAINER_HEIGHT / VISIBLE_ICONS;
-const PAUSE_DURATION = 4000;
-const SCROLL_DELAY = 500;
 
 // const tracks = [
 //   {
@@ -495,15 +489,6 @@ const tracks = [
 ];
 
 const ScrollingTracks = () => {
-  const [scrolled, setScrolled] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 50);
-    };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
 
   return (
     <>
