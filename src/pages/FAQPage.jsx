@@ -8,7 +8,7 @@ const faqData = [
   },
   {
     question: "When and where will the FOODMEET 2027 take place?",
-    answer: "The conference will be held in  Spain from April 26–27, 2027.",
+    answer: "The conference will be held on April 26–27, 2027, in Barcelona, Spain",
   },
   {
     question: "What are the highlights of FOODMEET 2027?",
