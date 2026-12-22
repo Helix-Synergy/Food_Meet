@@ -22,7 +22,7 @@ const Home = () => {
             </div>
           </div>
           {/* <h6 className="text-xl md:text-6xl my-2 w-full md:w-[90vw] md:leading-[70px]">
-           Food Agriculture <span className="text-4xl text-one">&</span>  Environmental Sciences Forum
+           Food, Agriculture <span className="text-4xl text-one">&</span>  Environmental Sciences Forum
        
 {/* logo.jpeg */}
           {/* </h6 > */} 

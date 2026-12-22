@@ -4,7 +4,7 @@ const faqData = [
   {
     question: "What is FOODMEET 2027?",
     answer:
-      "FOODMEET 2027, officially known as the “Food Agriculture & Environmental Sciences” (FOODMEET-2027), is a premier International conference organized by Helix Conferences. The event aims to bring together Food Science Professionals, Researchers, and Industry leaders to discuss and explore Advancements in Food Science & Technology.",
+      "FOODMEET 2027, officially known as the “Food, Agriculture & Environmental Sciences Forum” (FOODMEET-2027), is a premier International conference organized by Helix Conferences. The event aims to bring together Food Science Professionals, Researchers, and Industry leaders to discuss and explore Advancements in Food Science & Technology.",
   },
   {
     question: "When and where will the FOODMEET 2027 take place?",
