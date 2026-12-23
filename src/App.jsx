@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
 import Home from "./pages/Home";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -26,6 +26,27 @@ import ExecutiveMembers from "./pages/ExecutiveMembers";
 // import Orators from "./components/Orators";
 // import FAQ from "./components/Faq";
 import ChatbotWidget from "./components/Chatbot/ChatbotWidget";
+
+
+function RouteCanonical() {
+  const location = useLocation();
+
+  useEffect(() => {
+    const pathname = location.pathname === "/" ? "/" : location.pathname.replace(/\/+$/, "");
+    const canonicalUrl = `${window.location.origin}${pathname}`;
+    let canonical = document.querySelector('link[rel="canonical"]');
+
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.setAttribute("rel", "canonical");
+      document.head.appendChild(canonical);
+    }
+
+    canonical.setAttribute("href", canonicalUrl);
+  }, [location.pathname]);
+
+  return null;
+}
 
 function App() {
 
@@ -59,6 +80,7 @@ function App() {
 
   return (
     <Router>
+        <RouteCanonical />
       {/* {showMiniNavbar && <MiniNavbar />} */}
       <ScrollToTop />
       <QuickLinks />
